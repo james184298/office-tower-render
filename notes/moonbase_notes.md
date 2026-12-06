@@ -396,3 +396,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 22:52 CST (12-06) run: budget-limited (resets Dec 7); no new work; backup current (repo clean).
 - 23:52 CST (12-06) run: budget-limited (resets Dec 7); no new work; backup current (repo clean).
 - 00:52 CST (12-07) run: pool 91% used, resets 12-07 17:08 CST; no new work; backup current.
+- 01:52 CST (12-07) run: pool still ~91% used, resets 12-07 17:08 CST; no new work; backup current (repo clean).
