@@ -466,3 +466,8 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G41. Src selector: floor label "Starship Engineering" and active button 3 at 16.2 s; ours same but hand cursor icon differs/position (src cursor travels from selector to floor over 17.1-17.9 s, ours none). Add.
   G42. Toast "Mechazilla - Catching a flaky test" appears 17.8 s in both: OK.
   Next: review sheets 16+ (18.0 s on).
+- 23:55 CST (12-07) review sheets 16-17 (18.0-20.4 s; floor 3 holds, then floor-3 -> floor-2 swap at ~20.0 s):
+  G43. 18.0-20.0 s src floor 3 framing: facade/black-glass wall at upper LEFT, deck shifted left & larger, blobs bigger/saturated (orange, yellow cubes, blue, magenta, green), lower floor desks with wooden edge + magenta/cyan blobs; ours zoomed out, pale deck, facade at upper right, purple rug. Same as G40. Toast "Mechazilla" fades out at ~19.8 s in src; ours same.
+  G44. Src hand cursor: 19.2-19.6 s travels from floor to top-left (toward selector), clicks button 2 at 19.8-20.1 s; ours cursor only at selector from 19.8 s. Add path.
+  G45. Floor-3 -> floor-2 transition 20.0-20.3 s: src floor 3 slab slides/lifts away revealing floor 2 (Sky/Mission? label "Starship"->"Starlink?" 'Starlink' label at 20.1 s) with same camera; ours cuts to a different camera at 20.2 s showing floor 2 zoomed out with purple screen wall at upper left. Same as G39/E.
+  Next: review sheets 18+ (20.4 s on).
