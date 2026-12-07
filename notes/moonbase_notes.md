@@ -437,3 +437,10 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G19. Floors after reveal (7.2 s+): src floors are tight, slabs inset, dense colourful interiors, left wall carries tall lamp strip; ours has floors wider/taller, spacing larger, elevator shaft tall on right with pink lights, bottom TBM visible left-bottom (src TBM appears bottom-left too but smaller). Rock outline in ours has jagged right edge; src smooth. Match floor pitch and rock silhouette.
   G20. Hand cursor: src cursor moves over floors 7.8-8.3 s (to top-left 8.2 s); ours none visible. Add cursor path.
   Next: review sheets 8+ (8.4 s on).
+- 19:55 CST (12-07) review sheets 8-9 (8.4-10.8 s):
+  G21. Exhaust 8.4-9.9 s: src beam is a short blue cone/glow that starts at rocket bottom and fades out ~9.9 s with the rocket leaving frame top; ours is a long, flat, straight pale-blue column reaching frame top with white disc pad; src pad is a dark blue translucent crater ellipse (no white disc). Replace disc with dark crater, replace beam with soft cone.
+  G22. Rocket visible in src 8.4-8.9 s at top-left (leaving upward); ours shows only the nose tip of rocket at top at 8.4 s then none. Match rocket exit timing.
+  G23. Notification toast "Your click is on its way / Earth to Moon takes 1.3 seconds" bottom: src appears 8.7 s, ours same timing; src has "Sea of Tranquility" pill 8.4-8.6 s that ours matches. OK. "Mission Control" label by selector appears 8.8 s in both.
+  G24. Pad/ground props 10.0+ s: src has a white square pad at bottom-left of rock (10.0 s on); ours has it from 10.0 too but smaller. Src crater is a dark filled ellipse, ours a double ring outline.
+  G25. Cursor: src hand cursor sits at selector top-left (8.4-10.7 s) moving; ours has hand icon in selector from 8.8 s. Minor.
+  G26. Building geometry 8.4-10.8 s: src left wall has lit window dots column and lamp strip along entire left edge; floors thinner/more tilted; ours has wider floors with bigger interior spacing and pink-lit elevator on right wall extending beyond rock top; src elevator shorter, ends at rooftop box. Confirms G4/G19.
