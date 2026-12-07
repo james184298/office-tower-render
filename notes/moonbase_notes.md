@@ -500,3 +500,9 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G65. Cursor hand in src wanders over floors 34-35 s (lower left then centre), ours has cursor only at selector. Add (G54).
   G66. Src solar panels top-right are larger/bright-lit with small white dishes at their right edge; ours darker with no dishes. Add dishes.
   Next: review sheets 31+ (37.2 s on).
+- 04:55 CST (12-08) review sheets 31-32 (37.2-41.9 s wide shot, eclipse countdown 3s->1s):
+  G67. Sun in src: small round bright disc with soft glow at x~125-205/300, y~45, drifts slowly RIGHT toward Earth and shrinks slightly; at 41 s starts to overlap Earth (Earth becomes crescent-eclipsed). Ours: huge blown-out glow at top-left x~30-120, getting bigger, near the HUD pill; no drift. Make sun small, positioned (125/300,45/375)->(205/300,45/375), no oversized bloom.
+  G68. Earth in src turns into a dark crescent (shadowed by sun/eclipse) progressively from 37.2 s to 41.9 s (left side darkens, lit crescent on right); ours stays fully lit blue until ~41 s. Add progressive phase shadow.
+  G69. Cursor: src hand cursor moves slowly on floors 2-3 right side across 37-42 s; ours static at right of floor 3. (G54/G65)
+  G70. Building framing (G60) persistent: ours larger and shifted right/up; src rock cliff sides clearly darker striated; ours light-grey top surface (src top surface mid-grey with crater texture, big dark disc pad at left).
+  Next: review sheets 33+ (42 s on). sheets exist only to s32 in rv/; regenerate for later ranges.
