@@ -506,3 +506,11 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G69. Cursor: src hand cursor moves slowly on floors 2-3 right side across 37-42 s; ours static at right of floor 3. (G54/G65)
   G70. Building framing (G60) persistent: ours larger and shifted right/up; src rock cliff sides clearly darker striated; ours light-grey top surface (src top surface mid-grey with crater texture, big dark disc pad at left).
   Next: review sheets 33+ (42 s on). sheets exist only to s32 in rv/; regenerate for later ranges.
+- 05:55 CST (12-08) review sheets 33-35 (src 38.4-42 s; sheets rv/s33..s38.jpg now regenerated, s36-38 not yet read):
+  G71. SPACEX letters: src = bright white thick 3D letters standing upright at top-left of rock (x~150-290/300, y~90-125), clearly above/left of ours; ours are grey, thin, flat-lying and sit lower-right (x~450-580 of its panel). Rebuild sign: white emissive, thicker, upright, move up-left (part of G60 offset).
+  G72. Eclipse tint: src whole scene turns dark red/maroon starting ~39.9 s (sheet33 frame 0.4) with sun gone and a thick orange corona ring (Earth fully dark disc w/ city lights); ours tint begins ~0.5 s later (~40.5 s) and weaker, ring thin. Start tint at 39.9 s, thicker/brighter orange ring with glow, Earth disc darker.
+  G73. Sun/Earth at 38.4-39.9: src sun is small bright star left of Earth crescent (x~210/300), disc slowly slides onto Earth; ours huge bloom (G67) and Earth crescent opposite side (lit on left vs src lit on right).
+  G74. Src telemetry card (Telemetry, 'Signal from under Floor 1...' 41.6+ s) matches ours text; ours green icon OK. Src top-right pill 'working' counter amber highlight 41.8 s; ours same (OK).
+  G75. Cursor: src hand sweeps from floor 3 right side up to SPACEX sign and then to Earth (40.8-42 s: floor3 -> top of tower -> sign -> Earth ring); ours hand never moves (G54/G65/G69). Implement cursor path keyframes.
+  G76. Tower at right side: src lift tower is light glass shaft with orange lights and white satellite dishes (3 dishes) at its top-right; ours pink/brown box, no dishes (G66).
+  Next: review sheets 36+ (src 42 s on).
