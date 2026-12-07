@@ -471,3 +471,10 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G44. Src hand cursor: 19.2-19.6 s travels from floor to top-left (toward selector), clicks button 2 at 19.8-20.1 s; ours cursor only at selector from 19.8 s. Add path.
   G45. Floor-3 -> floor-2 transition 20.0-20.3 s: src floor 3 slab slides/lifts away revealing floor 2 (Sky/Mission? label "Starship"->"Starlink?" 'Starlink' label at 20.1 s) with same camera; ours cuts to a different camera at 20.2 s showing floor 2 zoomed out with purple screen wall at upper left. Same as G39/E.
   Next: review sheets 18+ (20.4 s on).
+- 00:55 CST (12-08) review sheets 18-20 (20.4-24.0 s; floor 2 'Starlink' hold; sheets regenerated in rv/sN.jpg, sheet n = (n-1)*1.2 s, 2x6 pairs src|ours):
+  G46. 20.4-24.0 s src floor 2 (Starlink): large close framing, deck fills frame, black-glass wall upper-left with world-map screen, long wooden desk row centre, white server racks in glass cage right, lower floor with black rocket-engine/tank object bottom-left and SPACEX sign; camera drifts slowly (zoom out + left shift, ~1.1x over 3.6 s). Ours: static zoomed-out view, purple rug + dome at left, purple screen on upper-right wall, black-glass facade at right; different furniture layout. Re-lay out floor 2 to match, add drift.
+  G47. Src floor-2 slab floats on rock with dark shadow wedge diagonal; ours shows light concrete pillars underneath and white pad bottom-left; src has no pillars (continuous dark facade underneath, yellow/black hazard stripe bottom-left appears ~22 s).
+  G48. Toast 'Laser Link - Tonight's post is ready. Earth gets it in 1.3 s.' appears ~21.0 s in src; ours ~21.2 s; hand cursor + tooltip 'Laser Link' above pink blob follows pink blob in src (21.6-24 s); ours has none. Add tooltip tag and moving cursor.
+  G49. Blobs: src pink (large), purple, orange cube, green, cyan/teal; ours smaller blue/purple/yellow/green around dome; positions differ. Same as G31/G34.
+  G50. Selector: src active '2' from 20.1 s; ours selector shows '3'/'2' flicker at 23.5-24 s (ours at 20.4 still shows 3 w/ cursor). Fix timing: switch to 2 at 20.1 s.
+  Next: review sheets 21+ (24.0 s on).
