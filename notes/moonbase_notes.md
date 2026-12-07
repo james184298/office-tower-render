@@ -452,3 +452,10 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G31. Characters (blobs) in src are smaller, saturated (orange, green, purple); ours are larger and pale/glowy with white halos. Reduce size/halo, boost saturation. Src has small white bot near floor centre; ours missing/different.
   G32. UI toast bottom 'Flight Director - Boss is 384,400 km away. Morale is up.' appears 12.1 s in ours, src ~12.2 s (src has it from 12.2; ours 12.1). Minor, shift +0.1 s. Selector: src hand cursor moves 12.6-13.1 s from selector down onto floor; ours has none.
   Next: review sheets 12+ (13.2 s on).
+- 22:00 CST (12-07) review sheets 12-13 (13.2-15.6 s; zoomed top floor):
+  G33. Src camera at 13.2-15.6 s keeps drifting: top floor slides left/up (screens at top y~60 by 14.4 s, floor deck nearly fills frame, left wall visible). Ours is STATIC from 13.2 s (screens at y~100, deck fixed). Add slow pan/zoom matching src.
+  G34. Characters: src has orange/green/purple/blue blobs at top desk rows plus a white round bot with "+ Flight Director" tooltip (appears 13.7 s) near centre; ours has pale pink/green/teal ghost blobs different positions, no bot, no tooltip. Recolour/reposition, add bot+tooltip.
+  G35. Src hand cursor moves from bot (13.2) up-left to orange blob (15.2-15.5 s); ours none.
+  G36. Src: lower floor with long wooden-edged desk row and pink/red/green blobs at bottom-left; ours lower floor shows purple dome/orange pot objects instead. Src has dark top-right skylight? ours has solar panels grid top-right + pink/yellow blobs on the roof (not in src). Remove roof blobs; src top-left shows a dark circular ring pad (ours also, ok).
+  G37. Ours has a green terminal panel + white vents block on left wall at screen left; src has dark grey left wall with lamp strip. Same as G28.
+  Next: review sheets 14+ (15.6 s on).
