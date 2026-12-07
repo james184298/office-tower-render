@@ -444,3 +444,11 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G24. Pad/ground props 10.0+ s: src has a white square pad at bottom-left of rock (10.0 s on); ours has it from 10.0 too but smaller. Src crater is a dark filled ellipse, ours a double ring outline.
   G25. Cursor: src hand cursor sits at selector top-left (8.4-10.7 s) moving; ours has hand icon in selector from 8.8 s. Minor.
   G26. Building geometry 8.4-10.8 s: src left wall has lit window dots column and lamp strip along entire left edge; floors thinner/more tilted; ours has wider floors with bigger interior spacing and pink-lit elevator on right wall extending beyond rock top; src elevator shorter, ends at rooftop box. Confirms G4/G19.
+- 21:50 CST (12-07) review sheets 10-11 (10.8-13.2 s; camera zooms into top floor):
+  G27. Zoom camera 10.8-13.2 s: src zooms/pans smoothly toward the top floor with a fixed framing (floor-1 desk rows fill frame by 13 s); ours zooms a bit faster/larger and shifts right, floor interiors wider. Match camera path keyframes (src crop shows left wall + lamp strip until 11.5 s; ours has no left wall by 11.2 s).
+  G28. Left wall in src during zoom is dark with lamp dots and a tall ribbed panel; ours shows light-grey flat wall. Same as G3/G26.
+  G29. Floor slab thickness: src slabs thin with dark underside, ours thick white; slab edges cut lines in ours bright. Same as G4.
+  G30. Crater at top-left: src soft dark blurred ellipse (no rings); ours has double white ring outline - remove rings (same as G24), keep dark filled crater, blur edge.
+  G31. Characters (blobs) in src are smaller, saturated (orange, green, purple); ours are larger and pale/glowy with white halos. Reduce size/halo, boost saturation. Src has small white bot near floor centre; ours missing/different.
+  G32. UI toast bottom 'Flight Director - Boss is 384,400 km away. Morale is up.' appears 12.1 s in ours, src ~12.2 s (src has it from 12.2; ours 12.1). Minor, shift +0.1 s. Selector: src hand cursor moves 12.6-13.1 s from selector down onto floor; ours has none.
+  Next: review sheets 12+ (13.2 s on).
