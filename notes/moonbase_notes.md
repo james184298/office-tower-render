@@ -403,3 +403,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 05:52 CST (12-07) run: pool still ~91% used, resets 12-07 17:08 CST; no new work; backup current (repo clean).
 - 06:52 CST (12-07) run: pool still ~91% used, resets 12-07 17:08 CST; no new work; backup current (repo clean).
 - 07:52 CST (12-07) run: pool still ~91% used, resets 12-07 17:08 CST; no new work; backup current (repo clean).
+- 08:52 CST (12-07) run: pool still ~91% used, resets 12-07 17:08 CST; no new work; backup current (repo clean).
