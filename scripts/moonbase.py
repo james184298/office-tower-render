@@ -635,7 +635,7 @@ for i in range(NF):
     y0, y1 = -B + d, YC
     W, D = x1-x0, y1-y0
     cx, cy = (x0+x1)/2, (y0+y1)/2
-    ST_ = float(os.environ.get("SLABT", 0.16))
+    ST_ = float(os.environ.get("SLABT", 0.06))
     box(f"slab{i}", (cx, cy, zf-ST_/2), (W, D, ST_), M_white, 0.01)
     box(f"floor{i}", (cx, cy, zf+0.002), (W-0.06, D-0.06, 0.004), M_slab if i == 0 else M_slabL)
     # thin glass railing on the two open edges
