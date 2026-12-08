@@ -534,3 +534,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 11:55 CST (12-08) run: SLABT 0.16->0.06 committed; test run 47982300934 (frames 1-300 step 30) dispatched; next: check results, then G1 floor 4 hide, framing G60.
 - 12:55 CST (12-08) run: test 47982300934 checked (anim/v7cmp_91.jpg): slabs now thinner (D improved) but ours still has 4 floors + TBM at 3 s, framing larger/right-shifted, rock lighter. Next: hide floor 4+TBM until build time, framing G60/G1.
 - 13:55 CST (12-08) run: no run active; no new code (floor-4 build time unknown, needs src check); backup only.
+- 14:55 CST (12-08) run: no run active, no code change; backup only.
