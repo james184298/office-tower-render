@@ -586,3 +586,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 16:52 CST (12-10) run: no code change; backup only.
 - 17:52 CST (12-10) run: no code change; backup only.
 - 18:52 CST (12-10) run: no code change; backup only.
+- 19:52 CST (12-10) run: no code change; backup only.
