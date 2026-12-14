@@ -684,3 +684,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 15:55 CST (12-14): test 49230515572 (HERODU 4.5) f1000-1040 reviewed: ours still ~11% lower/5% right of src at f1020 and shot is mid-camera-move (rock bottom cut; src shows whole rock). HERODU change had no visible effect -> framing likely driven by keyframes/OS_* timing, not T_HERO; next: inspect camera keyframe code ~line 215-300 in moonanim.py for the 31-36s segment.
 - 16:55 CST (12-14): f1020 framing is T_SOLAR (cam keys 33.6s), not T_HERO; set SOLAR_UP -0.1 (was 2.6, ~2.7 units = 11%); test run 49248529639 f1000-1040; next: compare f1020 vs src 34s.
 - 17:52 CST (12-14): SOLAR_UP -0.1 test 49248529639 f1020 reviewed: ours still ~13% lower and ~10% larger than src 34s (rock top y 190 vs 125 of 500); SOLAR_UP had little effect -> likely scale (zoom) key also needs reducing. Next: lower zoom in T_SOLAR keys.
+- 18:52 CST (12-14) run: no code change; backup only.
