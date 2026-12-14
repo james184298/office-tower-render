@@ -672,3 +672,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 06:52 CST (12-14) run: no code change; backup only (budget-limited).
 - 07:52 CST (12-14) run: no code change; backup only (budget-limited).
 - 08:52 CST (12-14) run: no code change; backup only (budget-limited).
+- 09:55 CST (12-14) run: Hark pool 8% used (not exhausted) but no code change this run; next run should start G60 framing/floor-4 hide edits in moonanim.py (T_HERO/OS_* keyframes ~line 215). Backup done.
