@@ -678,3 +678,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 12:12 CST (12-14): test 49208433672 showed ours ~8% too far right, ~10% too low vs src at 34 s (same scale); set HERODR 2.4 HERODU 3.0, retest run 49209489556 (frame 1020); next: compare to src 33.9s, continue G1 floor4 hide, G71 sign.
 - 12:55 CST (12-14): run 49209489556 collect failed (no frame artifacts; renders had produced nothing—step arg/frames mismatch?). Redispatched test ./ad.sh 10 3 50 4 1000-1040 -> 49215387566.
 - 13:05 CST (12-14): test 49215387566 done (f1020), compare anim/cmp_1020.jpg (left src, right ours) to verify HERODR/HERODU; backup pushed.
+- 13:10 CST (12-14): f1020 vs src 34s: ours still ~+10% right, ~+8% lower and slightly smaller rock; rock bottom cut. Next: lower HERODR (~1.0) / HERODU, check scale; then G1.
