@@ -675,3 +675,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 09:55 CST (12-14) run: Hark pool 8% used (not exhausted) but no code change this run; next run should start G60 framing/floor-4 hide edits in moonanim.py (T_HERO/OS_* keyframes ~line 215). Backup done.
 - 10:50 CST (12-14) run: no code change; backup only (no active GH runs).
 - 11:58 CST (12-14) run: G60 framing edit (OS0K 1.0, HERODR 0.7, HERODU 0.4 in moonanim.py), test run 49208433672 frames 990-1050 dispatched; next: compare vs src 33-35s, tune HERODR/HERODU.
+- 12:12 CST (12-14): test 49208433672 showed ours ~8% too far right, ~10% too low vs src at 34 s (same scale); set HERODR 2.4 HERODU 3.0, retest run 49209489556 (frame 1020); next: compare to src 33.9s, continue G1 floor4 hide, G71 sign.
