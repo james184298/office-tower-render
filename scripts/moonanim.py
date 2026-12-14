@@ -213,7 +213,7 @@ print("MOONANIM cab parts", sorted(set(o.name.split('.')[0] for o in cab_parts))
 # ================= camera =================
 OS0 = cam.ortho_scale * float(os.environ.get("OS0K", 1.0))
 T_HERO = target + right * float(os.environ.get("HERODR", 1.2)) - up * float(os.environ.get("HERODU", 4.5))
-T_SOLAR = target + up * float(os.environ.get("SOLAR_UP", 2.6))
+T_SOLAR = target + up * float(os.environ.get("SOLAR_UP", -0.1))
 OSF = float(os.environ.get("OSF", 8.2)); OSF0 = float(os.environ.get("OSF0", 8.5))
 def FT(i, dz=None):
     if dz is None: dz = float(os.environ.get("FTDZ0", 0.7)) if i == 0 else float(os.environ.get("FTDZ", -0.5))
