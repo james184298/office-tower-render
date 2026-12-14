@@ -686,3 +686,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 17:52 CST (12-14): SOLAR_UP -0.1 test 49248529639 f1020 reviewed: ours still ~13% lower and ~10% larger than src 34s (rock top y 190 vs 125 of 500); SOLAR_UP had little effect -> likely scale (zoom) key also needs reducing. Next: lower zoom in T_SOLAR keys.
 - 18:52 CST (12-14) run: no code change; backup only.
 - 19:52 CST (12-14) run: no code change; backup only.
+- 20:52 CST (12-14) run: no code change; backup only.
