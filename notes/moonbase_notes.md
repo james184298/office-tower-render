@@ -680,3 +680,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 13:05 CST (12-14): test 49215387566 done (f1020), compare anim/cmp_1020.jpg (left src, right ours) to verify HERODR/HERODU; backup pushed.
 - 13:10 CST (12-14): f1020 vs src 34s: ours still ~+10% right, ~+8% lower and slightly smaller rock; rock bottom cut. Next: lower HERODR (~1.0) / HERODU, check scale; then G1.
 - 13:55 CST (12-14): HERODR 1.2 HERODU 2.0 committed; test run 49222795511 (f1000-1040) dispatched; next: compare f1020 vs src 34s.
+- 14:55 CST (12-14): f1020 test showed ours ~11% too low (lowering DU moves object down); set HERODU 4.5, dispatched test (see last_run.txt); next: compare f1020 vs src 34s.
