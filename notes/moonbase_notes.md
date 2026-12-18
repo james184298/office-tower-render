@@ -790,3 +790,14 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 02:51 CST (12-19) run: budget-limited, no new work; backup pushed.
 - 03:51 CST (12-19) run: budget-limited, no new work; backup pushed.
 - 04:51 CST (12-19) run: budget-limited, no new work; backup pushed.
+- 05:55 CST (12-19) budget back (pool 12% used, daily 0%). Reviewed v7/sheets (src-left/v6-right 10fps) 001, 015, 035. PARTIAL G LIST (review remaining sheets 002-014,016-034,036-056 next run; append G items):
+  G1 (0-1.1s opening) our camera is zoomed in/shifted: src shows whole rock block with rocket top at frame top, rock base bottom ~y=340/375; ours is bigger, rock cut off at right and bottom, building shifted right.
+  G2 rocket: src is slimmer, grey-white, vertical, standing on the LEFT pad rim with pad ring visible at its base; ours is wider, has black cap + "SPACEX" vertical text, and base sits behind a ring at different position.
+  G3 rock: src rock sides are dark grey fine horizontal strata with sharp jagged edge on left; ours lighter grey, coarser strata, different silhouette (src has big left chunk/bulge at lower left, ours smooth).
+  G4 floor slabs/box: src building faces (dark wall left side + metal frame) vs ours light-grey walls; src glass wall frames/columns on left edge; ours has bright window strips on left (D).
+  G5 UI top chip: src "24 working | 1 working" only plus left chip "Starship Engineering 18 m" ... ours chip reads "SpaceX AI Office Live"; check text/position of every UI element (floor selector 1-5 at left, hand cursor, toast banners e.g. "Mechazilla..." at 17.8s, "Telemetry" toast at 40-42s).
+  G6 (16-18s close-up) src floor: darker walls at back (black panels), colourful bots (pink/orange/blue/yellow) on the floor, desks in rows with green screens; ours: whiter room, back wall with glass, fewer/different bots, purple rug in different place, different furniture, light-wood desks. Bots missing in ours.
+  G7 (40-42s night) src: red eclipse ring at top right with dim texture inside; ours ring thinner/brighter and empty. Src rock is dark maroon with smooth vertical strata and big bulge left, big dark crater circle top-left; ours has pad ring + different rock colour (more orange) and no crater.
+  G8 night building: src floors have warm lamps along left pillar, ours different; ours has extra pink/violet elevator shaft at right; src has clear glass elevator cage top right.
+  G9 night: hand cursor positions/timing differ (src cursor moves across building 40.8-41.9; ours none visible).
+  Plus D (slab overhang left), E (floor vanish method), F (TBM) as above.
