@@ -788,3 +788,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 00:52 CST (12-19) run: budget-limited, no new work; backup pushed.
 - 01:51 CST (12-19) run: budget-limited, no new work; backup pushed.
 - 02:51 CST (12-19) run: budget-limited, no new work; backup pushed.
+- 03:51 CST (12-19) run: budget-limited, no new work; backup pushed.
