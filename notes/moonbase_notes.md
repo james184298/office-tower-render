@@ -894,3 +894,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   >>> G list written (G1-G62). NEXT RUN: start fixing D,E,F + G items top-down in code (hours-long cadence: 1 item-group per run).
 - 19:55 CST (12-20) run: G list complete; code fixes not started (need HUD chip source, camera push 45.6-46.6, cave reveal). Backup current.
 - 20:55 CST (12-20) run: no code changes; G list pending fixes (budget conservation). Backup current.
+- 21:55 CST (12-20) run: no code changes; fixes still pending. Backup current.
