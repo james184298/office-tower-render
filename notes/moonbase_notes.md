@@ -892,3 +892,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 18:55 CST (12-20) reviewed sheet 056 (1:06.0-1:07.0s final hold, src-left/ours-right). REVIEW COMPLETE (sheets 055 skipped as optional):
   G62 (1:06.0-1:07.0 end card) src: building framed lower-left, rocket slimmer w/ black top, SPACEX letters at top-right bigger/rotated, dark rock skirt w/ lit window dots both sides, thick left glass wall; ours: building larger/right-shifted, rocket thicker w/ ring pad at base, grey-light rock skirt, glass elevator at right edge, HUD chip "SpaceX AI Office Live" top-left (src none), floors lighter vs src darker. Same fixes as G59-G61. Text overlay + Earth positions match.
   >>> G list written (G1-G62). NEXT RUN: start fixing D,E,F + G items top-down in code (hours-long cadence: 1 item-group per run).
+- 19:55 CST (12-20) run: G list complete; code fixes not started (need HUD chip source, camera push 45.6-46.6, cave reveal). Backup current.
