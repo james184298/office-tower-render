@@ -922,3 +922,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 22:55 CST (12-21) run: no code changes; block-geometry fix pending. Backup current.
 - 23:55 CST (12-21) run: no code changes; block-geometry fix pending. Backup current.
 - 00:55 CST (12-22) run: no code changes; block-geometry fix pending. Backup current.
+- 01:55 CST (12-22) run: no code changes; block-geometry fix pending. Backup current.
