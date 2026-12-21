@@ -915,3 +915,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 15:55 CST (12-21) run: no code changes (budget conservation); fixes pending. Backup current.
 - 16:55 CST (12-21) run: no code changes (budget conservation); fixes pending. Backup current.
 - 18:05 CST (12-21) run: budget OK (16% used), resumed. Test OS0K=1.25/1.4 at frame 1080 (runs 50774280812/50774294431): camera scale is NOT the main gap; src rock block is much taller/wider relative to building (building occupies ~60% of width, rock skirt extends far left/right/down, ground ledge shows flat top with large landing zone). Fix must be in rock/block geometry in moonbase.py (block dims), not camera. Next: enlarge block and shift building, compare frame 1080 + 15.
+- 18:55 CST (12-21) run: no code changes; block-geometry fix pending. Backup current.
