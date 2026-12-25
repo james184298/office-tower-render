@@ -1001,3 +1001,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 05:55 CST (12-25) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
 - 06:55 CST (12-25) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
 - 07:55 CST (12-25) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
+- 08:55 CST (12-25) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
