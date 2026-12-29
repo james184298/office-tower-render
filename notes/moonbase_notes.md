@@ -1130,3 +1130,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G9 (0-2.3 s) src rock strata dark, fine horizontal layers with light-lit left face; ours lighter, coarser layers, plus an extra vertical dotted/light column on left face.
   G10 (0-2.3 s) src floors: 5 floors with sloped-looking pale slabs, darker interiors; ours white slabs that overhang left (D), brighter, light-green glow items. Src right-side elevator column has pink/orange lights and sits flush with right wall; ours elevator wider, further out.
   G11 (1.6-1.8 s) text overlay fades out in both, timing similar (OK). Src rover at bottom-left under floor 5 (black truck); ours dark capsule/tunnel machine at bottom, slightly different.
+- 05:52 CST (12-30) run: no new work (budget-conservative); G list partial (sheets 003+ unread). Backup current.
