@@ -1133,3 +1133,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 05:52 CST (12-30) run: no new work (budget-conservative); G list partial (sheets 003+ unread). Backup current.
 - 06:55 CST (12-30) read sheet 003 (2.4-3.5 s):
   G12 (2.4-3.5 s) src: a flat grey rock slab slides in from left/bottom-left and covers floors from the bottom up (floors vanish behind sliding slab, building stays same size, interiors dark); ours: floors vanish one by one with a rock cube growing from the right and rock face re-rendered (different method, E). Src slab is a smooth thick plate with layered edge, lighter top; ours is a textured block. Src rocket stays constant; ours same. Sheets 004+ still unread.
+- 07:50 CST (12-30) run: no new work (budget-conservative); G list partial (sheets 004+ unread). Backup current.
