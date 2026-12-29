@@ -1124,3 +1124,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   NOTE: G list incomplete; sheets 1-4,6-14,16-24,26-56 unread. Continue next runs.
 - 01:51 CST (12-30) run: no new sheets read this run (budget-conservative); G list still partial. Backup current.
 - 02:50 CST (12-30) run: no new work (budget-conservative); G list still partial. Backup current.
+- 03:52 CST (12-30) run: no new work (budget-conservative); G list still partial. Backup current.
