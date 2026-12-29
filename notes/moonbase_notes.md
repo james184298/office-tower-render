@@ -1113,3 +1113,12 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 21:55 CST (12-29) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
 - 22:55 CST (12-29) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
 - 23:55 CST (12-29) run: no code changes; block-geometry fix pending (budget-limited). Backup current.
+- 00:55 CST (12-30) budget available again (pool 22% used). Started G review (sheets 5,15,25 read; left=src, right=v6). PARTIAL G LIST (remaining sheets still to read):
+  G1 (4-6 s) src rock block is a shorter, wider cube: layered strata darker/finer, rock side silhouette lower-left rounded, rocket sits further left-top with smaller scale; ours block taller, bigger, lighter grey, different left edge.
+  G2 (4-6 s) src has a white hand cursor at lower-centre of block; ours has none there. Src has no vertical ladder/dots line on rock face and no TBM at the bottom in this shot; ours shows a dotted shaft + TBM at lower-left of face.
+  G3 (4-6 s) src solar panels/sign/rover positions differ: src SPACEX sign larger, nearer top-right; src greenhouse module bottom-right of surface; ours has a white tank at the right edge not in src.
+  G4 (5.7-6 s) sunrise glow on surface-left appears in both, but src glow is whiter/on sign; check timing.
+  G5 (16-18 s) camera on floor 2: src is darker interior (dark wall/ceiling, charcoal) with many coloured creatures in rows and zoomed less; ours is brighter, white walls, different furniture layout and fewer creatures; UI toast "Mechazilla" appears at 17.8 s in both, src cursor moves across; ours has no hand cursor.
+  G6 (28-30 s) lobby: src dark grey interior with black frame gantry, many plants/statues, rover wheel bottom-left; ours white interior, different furniture, white floor slab overhang left, SPACEX sign on wall left (src: on floor deco). Src hand cursor on left tab column; ours none.
+  G7 global: src floor interiors are darker/higher contrast; ours washed out -> lighting/exposure pass needed. Hand cursor (touch pointer) missing in ours throughout.
+  NOTE: G list incomplete; sheets 1-4,6-14,16-24,26-56 unread. Continue next runs.
