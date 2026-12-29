@@ -1125,3 +1125,8 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 01:51 CST (12-30) run: no new sheets read this run (budget-conservative); G list still partial. Backup current.
 - 02:50 CST (12-30) run: no new work (budget-conservative); G list still partial. Backup current.
 - 03:52 CST (12-30) run: no new work (budget-conservative); G list still partial. Backup current.
+- 05:00 CST (12-30) read sheets 001-002 (0-2.3 s, src left / ours right):
+  G8 (0-2.3 s) shot is framed differently: src rocket is thin, tall, top cropped, left of centre; ours rocket thicker, rendered with SPACEX vertical text, more centred-right and bigger. Src building is a smaller cube with rock block narrower (right edge ~x=290/300); ours block wider, rock extends further right with big rock chunk.
+  G9 (0-2.3 s) src rock strata dark, fine horizontal layers with light-lit left face; ours lighter, coarser layers, plus an extra vertical dotted/light column on left face.
+  G10 (0-2.3 s) src floors: 5 floors with sloped-looking pale slabs, darker interiors; ours white slabs that overhang left (D), brighter, light-green glow items. Src right-side elevator column has pink/orange lights and sits flush with right wall; ours elevator wider, further out.
+  G11 (1.6-1.8 s) text overlay fades out in both, timing similar (OK). Src rover at bottom-left under floor 5 (black truck); ours dark capsule/tunnel machine at bottom, slightly different.
