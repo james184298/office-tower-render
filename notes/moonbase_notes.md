@@ -1135,3 +1135,7 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   G12 (2.4-3.5 s) src: a flat grey rock slab slides in from left/bottom-left and covers floors from the bottom up (floors vanish behind sliding slab, building stays same size, interiors dark); ours: floors vanish one by one with a rock cube growing from the right and rock face re-rendered (different method, E). Src slab is a smooth thick plate with layered edge, lighter top; ours is a textured block. Src rocket stays constant; ours same. Sheets 004+ still unread.
 - 07:50 CST (12-30) run: no new work (budget-conservative); G list partial (sheets 004+ unread). Backup current.
 - 08:50 CST (12-30) run: no new work (budget-conservative); G list partial (sheets 004+ unread). Backup current.
+- 09:55 CST (12-30) read sheet 004 (3.6-4.7 s):
+  G13 (3.6-4.0 s) src: the lid slab closes over the pit from the right/bottom with a thin protruding edge on the right (overhang at 3.6 s), then settles flush; ours closes by fading with floors visible longer and keeps a dotted shaft + TBM at left face and a pale tile at bottom (src has neither in this shot -> F: TBM only after nightfall). 
+  G14 (3.9-4.7 s) src rock block is shorter/squatter, rounded bottom-left silhouette, darker fine strata; ours taller, lighter, sharp bottom edge. UI: src hand cursor at lower centre appears 4.4 s (ours too, OK); level selector 4-1 left appears 4.2 s in both (OK). Ours rover/white box at right edge of surface not in src.
+  Sheets 005+ still unread.
