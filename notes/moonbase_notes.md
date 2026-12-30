@@ -1177,3 +1177,5 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 04:55 CST (12-31) read sheets 023+024 (26.4-28.7 s):
   G35 (26.4-27.5 s) Lobby static: src tight camera, floor cropped at left/bottom, dark grey floor with black gantry arch, big rocket capsule, characters (orange/green/blue/red/teal), hand cursor + "+ Octaweb" tooltip at top; black rover/engine cylinder at bottom-left on rock; ours: pulled back, bright white floor, no cursor/tooltip, tyre wheel on grey slab at left, white notebook below, wood-slat shelf. Same issues as G34 (D, G7).
   G36 (27.6-28.7 s) same as G35, src static; src "Lobby" label + selector 1 highlighted, ours "SpaceX AI Office". Sheets 025+ unread.
+- 05:55 CST (12-31) read sheet 025 (28.8-29.9 s):
+  G37 (28.8-29.9 s) Lobby static: src dark grey floor, rocket capsule + gantry arch, hand cursor moves from floor to top-left level selector (29.1-29.9 s), tooltip "+ Octaweb"; tight camera cropped left. Ours: bright white floor, white slab overhang (D), slat shelves + green wall at right not in src, no cursor, tyre at left, notebook below; label "SpaceX AI Office" vs "Lobby". Sheets 026+ unread.
