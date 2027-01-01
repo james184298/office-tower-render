@@ -1240,3 +1240,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
   SUMMARY of recurring global diffs for V7 FIX LIST: (1) stack framing: src left-aligned/larger, ours right-shifted/smaller across ~40-67 s; (2) D slab overhang; (3) right elevator column w/ pink lights absent in src; (4) rock colour/texture: src dark charcoal smooth strata, ours lighter/brick at times; (5) pad: src blue ellipse/no ring; (6) F TBM dig + cave scene camera/lighting (G56-G62); (7) missing scroll-up transition 58.1-60 s (G62-G64); (8) src floor interiors bright white at zoom, ours dark tan. Next runs: work fix list top-down starting with (1)(2)(3) in code.
 - 02:53 CST (01-01) run: G list complete (G1-G69 + summary); fix phase not started this run (budget); backup current.
 - 03:51 CST (01-01) run: no fix work started (budget); backup verified.
+- 12:50 CST (01-01) run: no fix work started (budget); backup verified.
