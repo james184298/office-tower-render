@@ -1260,3 +1260,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 05:52 CST (01-02) run: no fix work started (budget); backup verified.
 - 06:50 CST (01-02) run: no fix work started (budget); backup verified.
 - 07:50 CST (01-02) run: no fix work started (budget); backup verified.
+- 08:50 CST (01-02) run: no fix work started (budget); backup verified.
