@@ -1270,3 +1270,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 15:55 CST (01-02) run: test 53262617960 failed: frames arg must be a range (a-b), not list. Redispatched 53268724238 (step 435, 30-900 => frames 30,465,900 @50% JPEG); fetch next run; no fixes yet.
 - 16:55 CST (01-02) run: fetched test 53268724238 (frames 30,465,900 @50% JPEG, anim/runs/53268724238/out). f465 vs src: ours framing/scale far off (src close-up of mission control floor, ours whole stack), confirms G1/G60 framing is the top fix; no code changes yet this run; next: edit camera framing in moonanim.py.
 - 17:51 CST (01-02) run: no new work; no active runs; backup verified. Next: edit camera framing in moonanim.py (G1/G60).
+- 18:50 CST (01-02) run: no new work; no active runs; backup verified. Next: camera framing G1/G60 in moonanim.py.
