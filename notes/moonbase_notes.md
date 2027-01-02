@@ -1264,3 +1264,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 09:51 CST (01-02) run: no fix work started (budget); backup verified.
 - 10:52 CST (01-02) run: no fix work started (budget); backup verified.
 - 11:52 CST (01-02) run: no fix work started (budget); backup verified.
+- 12:58 CST (01-02) run: budget is available again (pool 27%). Dispatched test 53250603502 (frames 30,500,900 @50%) to start D slab-overhang work; output retrieval (only times.txt in out-branch) still to check next run; no fixes committed yet.
