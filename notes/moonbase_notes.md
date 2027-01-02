@@ -1273,3 +1273,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 18:50 CST (01-02) run: no new work; no active runs; backup verified. Next: camera framing G1/G60 in moonanim.py.
 - 19:51 CST (01-02) run: no new work; backup verified (repo clean, pushed 18:50).
 - 20:52 CST (01-02) run: no new work; backup verified.
+- 21:55 CST (01-02) run: committed wide framing OS0K 1.06 / HERODR 2.5 (G60, guess); test 53306425639 (frames 30,465,900 @50% JPEG) dispatched; fetch + compare next run.
