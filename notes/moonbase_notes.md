@@ -1276,3 +1276,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 21:55 CST (01-02) run: committed wide framing OS0K 1.06 / HERODR 2.5 (G60, guess); test 53306425639 (frames 30,465,900 @50% JPEG) dispatched; fetch + compare next run.
 - 22:55 CST (01-02) run: fetched 53306425639; f465 now shows a mission-control floor but source is ~1.8x more zoomed and camera is looking further left/down; ours still too wide (tune OS0K/HERODR higher zoom next). No new dispatch.
 - 23:55 CST (01-02) run: dispatched test (OS0K=0.6 HERODR=1.5, frames 30,465,900 @50%) via env; fetch next run.
+- 00:55 CST (01-03) run: f465 (OS0K .6, HERODR 1.5) closer but still ~1.5x too wide; dispatched 2 variants (OS0K=.4 HERODR=.5/HERODU=5.5 and HERODR=-1); fetch next run.
