@@ -1267,3 +1267,4 @@ Helpers: `jd.sh CMD` dispatches and prints run id; `jw.sh RUN` polls ~100 s, the
 - 12:58 CST (01-02) run: budget is available again (pool 27%). Dispatched test 53250603502 (frames 30,500,900 @50%) to start D slab-overhang work; output retrieval (only times.txt in out-branch) still to check next run; no fixes committed yet.
 - 13:52 CST (01-02) run: test 53250603502 finished but out branch has only times.txt (frames not published, fmt likely PNG; artifacts expired) - redispatch with fmt JPEG next run; no fixes committed.
 - 14:53 CST (01-02) run: redispatched test 53262617960 fmt JPEG frames 30,500,900 @50%; fetch next run; no fixes yet.
+- 15:55 CST (01-02) run: test 53262617960 failed: frames arg must be a range (a-b), not list. Redispatched 53268724238 (step 435, 30-900 => frames 30,465,900 @50% JPEG); fetch next run; no fixes yet.
